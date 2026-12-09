@@ -1,22 +1,8 @@
 {
   "week": "2026-11-04",
   "days_back": 7,
-  "message_count": 16,
+  "message_count": 14,
   "messages": [
-    {
-      "source": "TechCrunch",
-      "title": "I tried Apple's Siri Recaps. They're surprisingly useful — and a ...",
-      "likes": 0,
-      "dislikes": 0,
-      "timestamp": "2026-11-04T18:21:04.877000+00:00"
-    },
-    {
-      "source": "Solidot",
-      "title": "奇客Solidot | Bethesda 宣布《上古卷轴VI：哨兵》",
-      "likes": 0,
-      "dislikes": 0,
-      "timestamp": "2026-11-04T10:13:58.654000+00:00"
-    },
     {
       "source": "Solidot",
       "title": "奇客Solidot | Tor Browser 16.0 释出",
@@ -25,7 +11,7 @@
       "timestamp": "2026-11-03T18:10:47.202000+00:00"
     },
     {
-      "source": "Ars Technica",
+      "source": "Ars",
       "title": "Third person dies of bird flu since virus started jumping to livestock",
       "likes": 0,
       "dislikes": 0,
@@ -39,14 +25,14 @@
       "timestamp": "2026-11-02T20:35:33.252000+00:00"
     },
     {
-      "source": "Ars Technica",
+      "source": "Ars",
       "title": "Oh captain, our captain: Ars staff remembers Patrick Stewart",
       "likes": 0,
       "dislikes": 0,
       "timestamp": "2026-11-02T10:22:25.231000+00:00"
     },
     {
-      "source": "Ars Technica",
+      "source": "Ars",
       "title": "Over 25% of people lie to get antibiotics—and their lies aren't e...",
       "likes": 0,
       "dislikes": 0,
@@ -60,7 +46,7 @@
       "timestamp": "2026-11-01T09:56:01.442000+00:00"
     },
     {
-      "source": "MIT Tech Review",
+      "source": "MIT",
       "title": "Our climate models have a big, dangerous blind spot",
       "likes": 0,
       "dislikes": 0,
@@ -74,7 +60,7 @@
       "timestamp": "2026-10-31T09:08:00.696000+00:00"
     },
     {
-      "source": "Ars Technica",
+      "source": "Ars",
       "title": "Hackers steal $6.3 billion from Binance in record crypto heist",
       "likes": 0,
       "dislikes": 0,
@@ -102,7 +88,7 @@
       "timestamp": "2026-10-29T09:10:05.447000+00:00"
     },
     {
-      "source": "Ars Technica",
+      "source": "Ars",
       "title": "Apple refreshes the iMac, entry-level MacBook Pro with the M6 chip",
       "likes": 0,
       "dislikes": 0,
